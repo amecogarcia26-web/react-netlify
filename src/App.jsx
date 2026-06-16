@@ -9,6 +9,7 @@ function App() {
      
       <div className="container">
         <h1>React en Netlify con Github</h1>
+        <h2>Contenido añadido</h2>
           
           </div>        
     </>
