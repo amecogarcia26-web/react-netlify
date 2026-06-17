@@ -4,19 +4,6 @@ import "./App.css"
 
 function App() {
 
-const [datosApi,setDatosapi]=useState({});
- 
-useEffect(()=>{
-  async function obtenerDatos(){
-      const url="https://api-render-xbzs.onrender.com/api"
-      const respuesta=await fetch(url);
-      const datos=await respuesta.json();
-      setDatosapi(datos);
-  }
-
-  obtenerDatos();
-
-})
 
   return (
     <>
